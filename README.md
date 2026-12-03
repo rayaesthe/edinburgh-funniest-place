@@ -32,14 +32,17 @@ Step on it the wrong way after Scottish drizzle, and the tilted stone turns into
 
 ![Three-Panel Loose Slab Gameplay Comic](./readme-assets/how-to-stomp.jpg)
 
-- **狂点飙速（Rapid Stomp & Pace Multiplier）**  
-  Click or mash `Space` continuously to charge the live **CPS Speed Meter (`0 → 15+/s`)**. Faster clicking dynamically boosts your gauge multiplier up to **`5.0×`** and triggers Scottish slang cheers (*"Pure Belter!"*, *"Gie It Laldy!"*, *"Lang May Yer Lum Reek!"*), culminating in the **Edinburgh Castle 1 o'clock Gun** camera shake!  
-  手速越快收益越高！持续连点激活最高 `5.0×` 倍率，触发实时苏格兰俚语语音助威与城堡一点钟礼炮震屏。
-- **长按蓄力高压水柱（Hold to Charge Geyser）**  
-  Press and hold on the loose flagstone to tilt it deeper and build pressure underneath, then release for a massive **Pressurized Water Geyser** + close-up **lens droplet splashes** in Macro view.  
-  长按石板翘起斜角蓄满水压，松手即刻引爆水帘喷泉（近景模式还会把水花溅到镜头上！）。
-- **40 件苏格兰奇物 · 20 轮任务 · 22 项成就（40 Relics, 20 Quests & 3-Track Trophies）**  
-  Unlock everything from *Irn-Bru Tins*, *Tartan Rubber Ducks*, *Baby Highland Coos*, and *Bagpipes* to *Nessie*, *Waverley Wizard Wands*, and the *Crown of Scotland*—each inspectable in **unobstructed 3D Spotlight Macro** with real rendered 3D thumbnails in the Codex & Collection rail.
+- **时机博弈：爱丁堡街头水坑陷阱（Timing & Street-Trap Ambush）**  
+  5 类风格化低多边形路人沿人行道经过 85 号门前：  
+  - 🎒 **赶课爱大学生**：踩水命中惊呼飞咖啡，稳定加连击与进度；  
+  - ☂️ **撑格子伞游客**：路过石板停步拍照，**长按蓄力高压水柱（Geyser）**才能把雨伞顶翻并触发高额暴击；  
+  - 🕊️ **偷薯条海鸥**：低空扑向路缘的限时彩蛋目标，狙击掉落稀缺线索；  
+  - ⛔ **老奶奶 / 巡逻警察**：带红圈警告的禁忌目标——必须**忍住不踩**，礼貌放行同样加连击与进度；  
+  - 🎭 **狂奔 Fringe 街头艺人**：高速冲刺目标，预判命中触发特写慢镜头 *Pure Belter!!* 与贝雷帽飞天。
+- **40 件苏格兰藏品 · 7 项玩具被动 · 10 轮挑战 · 14 项成就**  
+  取消枯燥数值肝墙！28 件轻量化进度藏品 + 12 件**街头时机解谜藏品**（如翻伞解锁 *被大风掀翻的格子伞*、暗夜关灯命中解锁 *忠犬巴比青铜雕像*）。解锁特定藏品还能直接在街角产生**可视化玩具联动**（如路灯哨兵海鸥预警下一位路人、忠犬雕像抵消误踩惩罚、高地风笛扩大水柱范围）。
+- **双端流畅运行 + 中英双语切换 + EH8 战绩分享卡**  
+  自动识别桌面高画质与移动端省电流畅模式（支持双指缩放、默认开启 PDSA 温暖橱窗灯光），可在右上角 ⚙️ **设置** 里随时切换 **`中文` / `English`** 与画质档位，并一键生成本局战绩 PNG 分享图。
 
 ---
 
@@ -60,15 +63,15 @@ Beneath the wet sandstone slabs and red bike rack lies an asymmetric subterranea
 
 | 按键 / 操作 | 功能说明 |
 | :--- | :--- |
-| **左键点击石板** / `Space` | 踩踏松动石板，累积连击与手速倍率 |
-| **左键长按石板** | 斜角翘起蓄力，蓄满释放高压水泉（Geyser） |
-| **点击已蹦出的 3D 宝物** | 进入无遮挡 **3D 聚光灯微距鉴赏**（拖拽旋转 / 滚轮缩放 / `Esc` 退出） |
-| **左键拖拽 / 滚轮** | 自由 360° 环绕与远近缩放街角微缩模型 |
-| `1` / `2` | 切换右上角视角预设（**Main View** 全景 / **Slab Macro** 石板微距） |
-| `D` / `V` / `L` | 切换 **雨夜 ↔ 晴昼** / **雨水与水洼** / **底层商店橱窗灯光** |
-| `F` / `M` | 切换 **物理移轴景深 (DoF)** / **凯尔特竖琴 Clàrsach BGM 与环境音效静音** |
-| `C` | 打开 **40 藏品图鉴与 22 项三轨成就总览** |
-| `H` / 👁 眼睛图标 | 进入 **纯净摄影模式**（右上角保留 **`Show UI · H`** 按钮随时一键恢复界面） |
+| **点击/轻点石板** / `Space` | 踩踏松动石板，精确命中路人累积连击 |
+| **按住石板蓄力松手** | 斜角翘起蓄满水压释放高压水泉（可掀翻游客雨伞） |
+| **点击已蹦出的 3D 宝物** | 进入无遮挡 **3D 聚光灯微距鉴赏**（拖拽旋转 / 滚轮·双指缩放 / `Esc` 退出） |
+| **拖拽 / 滚轮·双指捏合** | 自由 360° 环绕与远近缩放街角微缩模型 |
+| `1` / `2`（移动端底部按钮） | 切换远近视角（**街角全景 / 石板近景**） |
+| `D` / `V` / `L` | 切换 **雨夜 ↔ 晴昼** / **雨水与水洼** / **商店橱窗灯光（默认开启）** |
+| `F` / `M` / ⚙️ 设置 | 开关 **移轴景深** / **音效**，以及切换 **中文 ↔ English** 与 **流畅/高画质** |
+| `C` / 左上角连击胶囊 | 打开 **40 藏品图鉴与 14 项成就** / **EH8 街头档案战绩卡** |
+| `H` / 👁 纯净观景 | 隐藏 HUD（右上角保留 **`显示界面`** 按钮随时一键恢复） |
 | `R` | 重置相机到默认英雄视角 |
 
 ---
